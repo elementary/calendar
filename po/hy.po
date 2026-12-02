@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 17:04+0000\n"
-"PO-Revision-Date: 2026-11-27 01:42+0000\n"
+"PO-Revision-Date: 2026-12-03 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/calendar/"
 "calendar/hy/>\n"
@@ -82,7 +82,7 @@ msgid ""
 "events."
 msgstr ""
 "Ձեր գալիք իրադարձությունները ցուցադրվելու են այստեղ, երբ ընտրեք օր "
-"իրադարձություններով"
+"իրադարձություններով։"
 
 #: src/AgendaView.vala:153
 msgid "During the day"
@@ -838,12 +838,12 @@ msgstr "Փորձեք փոխել որոնման բառերը։"
 
 #: src/Widgets/DeleteDialog.vala:22
 msgid "Delete this occurrence of event?"
-msgstr "Ջնջե՞լ իրադարձության այս կրկնությունը"
+msgstr "Ջնջե՞լ իրադարձության այս կրկնությունը?"
 
 #: src/Widgets/DeleteDialog.vala:24
 #, c-format
 msgid "Delete this occurrence of event “%s”?"
-msgstr "Ջնջե՞լ «%s» իրադարձության այս կրկնությունը"
+msgstr "Ջնջե՞լ «%s» իրադարձության այս կրկնությունը?"
 
 #: src/Widgets/DeleteDialog.vala:26
 msgid ""
@@ -859,12 +859,12 @@ msgstr "Ջնջել կրկնությունը"
 
 #: src/Widgets/DeleteDialog.vala:34 src/Widgets/DeleteDialog.vala:43
 msgid "Delete event?"
-msgstr "Ջնջե՞լ իրադարձությունը"
+msgstr "Ջնջե՞լ իրադարձությունը?"
 
 #: src/Widgets/DeleteDialog.vala:36 src/Widgets/DeleteDialog.vala:45
 #, c-format
 msgid "Delete event “%s”?"
-msgstr "Ջնջե՞լ «%s» իրադարձությունը"
+msgstr "Ջնջե՞լ «%s» իրադարձությունը?"
 
 #. Should question mark be in or out of quotes?
 #: src/Widgets/DeleteDialog.vala:38
@@ -882,7 +882,7 @@ msgstr "Այս իրադարձությունը կջնջվի անվերադարձ�
 
 #: src/Widgets/EventMenu.vala:34 src/Widgets/SourceRow.vala:72
 msgid "Edit…"
-msgstr "Փոփոխել"
+msgstr "Փոփոխել…"
 
 #: src/Widgets/EventMenu.vala:35
 msgid "Duplicate…"
@@ -902,7 +902,7 @@ msgstr "Հեռացնել"
 
 #: src/Widgets/SourcePopover.vala:44
 msgid "Add New Calendar…"
-msgstr "Ավելացնել նոր օրացույց"
+msgstr "Ավելացնել նոր օրացույց…"
 
 #: src/Widgets/SourcePopover.vala:48
 msgid "Import iCalendar File…"
