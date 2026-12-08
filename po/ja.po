@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 21:05+0000\n"
-"PO-Revision-Date: 2026-10-12 08:03+0000\n"
+"PO-Revision-Date: 2026-12-09 22:04+0000\n"
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.elementaryos.org/projects/calendar/"
 "calendar/ja/>\n"
@@ -652,10 +652,9 @@ msgid "Show Week Numbers"
 msgstr "週番号を表示"
 
 #: src/Grid/VAutoHider.vala:63 src/Grid/VAutoHider.vala:113
-#, fuzzy, c-format
-#| msgid "%i more…"
+#, c-format
 msgid "%u more…"
-msgstr "他 %i 件…"
+msgstr "他 %u 件…"
 
 #: src/SourceDialog/SourceDialog.vala:56
 msgid "Create"
