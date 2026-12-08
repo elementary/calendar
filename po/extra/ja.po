@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 21:05+0000\n"
-"PO-Revision-Date: 2026-10-12 08:03+0000\n"
+"PO-Revision-Date: 2026-12-09 22:04+0000\n"
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.elementaryos.org/projects/calendar/"
 "extra/ja/>\n"
@@ -64,10 +64,8 @@ msgid "Improve screen reader support"
 msgstr "スクリーンリーダーへの対応を改善"
 
 #: data/calendar.metainfo.xml.in:77
-#, fuzzy
-#| msgid "Improve screen reader support"
 msgid "Improve touch screen support"
-msgstr "スクリーンリーダーへの対応を改善"
+msgstr "タッチスクリーンへの対応を改善"
 
 #: data/calendar.metainfo.xml.in:105
 msgid "New flatter design"
