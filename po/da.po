@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 21:05+0000\n"
-"PO-Revision-Date: 2026-11-21 23:04+0000\n"
+"PO-Revision-Date: 2026-12-11 21:04+0000\n"
 "Last-Translator: CodeBeats <nicholai67@hotmail.com>\n"
 "Language-Team: Danish <https://l10n.elementaryos.org/projects/calendar/"
 "calendar/da/>\n"
@@ -661,10 +661,9 @@ msgid "Show Week Numbers"
 msgstr "Vis ugenumre"
 
 #: src/Grid/VAutoHider.vala:63 src/Grid/VAutoHider.vala:113
-#, fuzzy, c-format
-#| msgid "%i more…"
+#, c-format
 msgid "%u more…"
-msgstr "%i mere…"
+msgstr "%u mere…"
 
 #: src/SourceDialog/SourceDialog.vala:56
 msgid "Create"
