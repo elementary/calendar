@@ -1,4 +1,4 @@
-Source: maya-calendar
+Source: io.elementary.calendar
 Section: utils
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
@@ -24,8 +24,10 @@ Build-Depends: debhelper (>= 10.5.1),
 Standards-Version: 4.1.1
 Homepage: https://github.com/elementary/calendar
 
-Package: maya-calendar
+Package: io.elementary.calendar
 Architecture: any
+Breaks: maya-calendar (<< 8.0.2)
+Replaces: maya-calendar (<< 8.0.2)
 Depends: libmaya-calendar0 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
@@ -38,11 +40,19 @@ Description: Gtk calendar application
  to notify the user about upcoming events and supports synchronization with
  most online services.
 
+Package: maya-calendar
+Architecture: all
+Depends: io.elementary.calendar, ${misc:Depends}
+Section: oldlibs
+Priority: optional
+Description: transitional dummy package
+ This is a transitional dummy package. It can safely be removed.
+
 Package: libmaya-calendar0
 Architecture: any
 Section: libs
 Multi-Arch: same
-Enhances: maya-calendar
+Enhances: io.elementary.calendar
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Gtk calendar application (shared library)
  A slim, lightweight calendar app that syncs and manages multiple calendars
