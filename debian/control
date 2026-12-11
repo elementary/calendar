@@ -1,8 +1,6 @@
 Source: io.elementary.calendar
 Section: utils
 Priority: optional
-Breaks: maya-calendar (<< 8.0.2)
-Replaces: maya-calendar (<< 8.0.2)
 Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper (>= 10.5.1),
                libadwaita-1-dev (>= 1.0.0),
@@ -28,6 +26,8 @@ Homepage: https://github.com/elementary/calendar
 
 Package: io.elementary.calendar
 Architecture: any
+Breaks: maya-calendar (<< 8.0.2)
+Replaces: maya-calendar (<< 8.0.2)
 Depends: libmaya-calendar0 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
