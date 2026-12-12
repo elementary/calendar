@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:23+0000\n"
+"POT-Creation-Date: 2026-12-08 21:05+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -36,62 +36,64 @@ msgstr ""
 msgid "elementary, Inc."
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:60 data/calendar.metainfo.xml.in:79
-#: data/calendar.metainfo.xml.in:89 data/calendar.metainfo.xml.in:103
-#: data/calendar.metainfo.xml.in:115 data/calendar.metainfo.xml.in:127
+#: data/calendar.metainfo.xml.in:60 data/calendar.metainfo.xml.in:74
+#: data/calendar.metainfo.xml.in:93 data/calendar.metainfo.xml.in:103
+#: data/calendar.metainfo.xml.in:117 data/calendar.metainfo.xml.in:129
+#: data/calendar.metainfo.xml.in:141
 msgid "Minor Updates:"
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:62 data/calendar.metainfo.xml.in:81
-msgid "Improve screen reader support"
-msgstr ""
-
-#: data/calendar.metainfo.xml.in:63
-msgid "Improve touch screen support"
-msgstr ""
-
-#: data/calendar.metainfo.xml.in:64 data/calendar.metainfo.xml.in:82
-#: data/calendar.metainfo.xml.in:92 data/calendar.metainfo.xml.in:105
-#: data/calendar.metainfo.xml.in:117 data/calendar.metainfo.xml.in:130
-msgid "Updated translations"
-msgstr ""
-
-#: data/calendar.metainfo.xml.in:91
-msgid "New flatter design"
-msgstr ""
-
-#: data/calendar.metainfo.xml.in:129
+#: data/calendar.metainfo.xml.in:62 data/calendar.metainfo.xml.in:143
 msgid "Updated app icon"
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:137
+#: data/calendar.metainfo.xml.in:63 data/calendar.metainfo.xml.in:78
+#: data/calendar.metainfo.xml.in:96 data/calendar.metainfo.xml.in:106
+#: data/calendar.metainfo.xml.in:119 data/calendar.metainfo.xml.in:131
+#: data/calendar.metainfo.xml.in:144
+msgid "Updated translations"
+msgstr ""
+
+#: data/calendar.metainfo.xml.in:76 data/calendar.metainfo.xml.in:95
+msgid "Improve screen reader support"
+msgstr ""
+
+#: data/calendar.metainfo.xml.in:77
+msgid "Improve touch screen support"
+msgstr ""
+
+#: data/calendar.metainfo.xml.in:105
+msgid "New flatter design"
+msgstr ""
+
+#: data/calendar.metainfo.xml.in:151
 msgid "Features:"
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:139
+#: data/calendar.metainfo.xml.in:153
 msgid "Ask for confirmation before deleting events"
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:140
+#: data/calendar.metainfo.xml.in:154
 msgid ""
 "Follow email and web links in the event description with Control + Click"
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:142
+#: data/calendar.metainfo.xml.in:156
 msgid "Fixes:"
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:144
+#: data/calendar.metainfo.xml.in:158
 msgid ""
 "Disabled checkbox \"Mark as default calendar\" in calendar settings, if the "
 "calendar is read-only"
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:145
+#: data/calendar.metainfo.xml.in:159
 msgid "Removed no longer needed sandbox permission for accounts service"
 msgstr ""
 
-#: data/calendar.metainfo.xml.in:146
+#: data/calendar.metainfo.xml.in:160
 msgid "Fixed potential memory leak"
 msgstr ""
 

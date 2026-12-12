@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-13 17:04+0000\n"
+"POT-Creation-Date: 2026-12-08 21:05+0000\n"
 "PO-Revision-Date: 2026-12-03 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/calendar/"
@@ -76,7 +76,7 @@ msgstr "Սերվերը գործածում է հանդիպումների հրավ
 msgid "Create a new event"
 msgstr "Ստեղծել նոր իրադարձություն"
 
-#: src/AgendaView.vala:52
+#: src/AgendaView.vala:51
 msgid ""
 "Your upcoming events will be displayed here when you select a date with "
 "events."
@@ -124,7 +124,7 @@ msgstr "Կենտրոնանալ նշված օրվա վրա"
 msgid "date"
 msgstr "ամսաթիվ"
 
-#: src/Application.vala:183
+#: src/Application.vala:174
 msgid ""
 "Calendar will automatically start when this device turns on and run when its "
 "window is closed so that it can send event notifications."
@@ -168,11 +168,11 @@ msgstr "Ընդհանուր տեղեկություններ"
 msgid "Location"
 msgstr "Վայր"
 
-#: src/EventEdition/EventDialog.vala:113 src/EventEdition/GuestsPanel.vala:51
+#: src/EventEdition/EventDialog.vala:113 src/EventEdition/GuestsPanel.vala:50
 msgid "Invitees"
 msgstr "Հրավիրվածներ"
 
-#: src/EventEdition/EventDialog.vala:114 src/EventEdition/ReminderPanel.vala:33
+#: src/EventEdition/EventDialog.vala:114 src/EventEdition/ReminderPanel.vala:31
 msgid "Reminders"
 msgstr "Հիշեցումներ"
 
@@ -182,20 +182,19 @@ msgctxt "Section Header"
 msgid "Repeat"
 msgstr "Կրկնություն"
 
-#: src/EventEdition/EventDialog.vala:137
+#: src/EventEdition/EventDialog.vala:140
 msgid "Delete Event…"
 msgstr "Ջնջել իրադարձությունը…"
 
-#: src/EventEdition/EventDialog.vala:152
+#: src/EventEdition/EventDialog.vala:155
 msgid "Create Event"
 msgstr "Ստեղծել իրադարձություն"
 
-#: src/EventEdition/EventDialog.vala:155
+#: src/EventEdition/EventDialog.vala:158
 msgid "Save Changes"
 msgstr "Պահպանել փոփոխությունները"
 
-#: src/EventEdition/EventDialog.vala:158 src/Grid/CalendarView.vala:207
-#: src/SourceDialog/SourceDialog.vala:54 src/Widgets/SourcePopover.vala:89
+#: src/EventEdition/EventDialog.vala:161 src/SourceDialog/SourceDialog.vala:54
 msgid "Cancel"
 msgstr "Չեղարկել"
 
@@ -215,7 +214,7 @@ msgstr "Հնարավոր է"
 msgid "No Invitees"
 msgstr "Հրավիրվածներ չկան"
 
-#: src/EventEdition/GuestsPanel.vala:85
+#: src/EventEdition/GuestsPanel.vala:84
 msgid "Invite"
 msgstr "Հրավիրել"
 
@@ -247,11 +246,11 @@ msgstr "Վերնագիր՝"
 msgid "Press enter to parse event"
 msgstr "Իրադարձությունը վերլուծելու համար սեղմեք Enter"
 
-#: src/EventEdition/InfoPanel.vala:171
+#: src/EventEdition/InfoPanel.vala:172
 msgid "Calendar:"
 msgstr "Օրացույց՝"
 
-#: src/EventEdition/InfoPanel.vala:189
+#: src/EventEdition/InfoPanel.vala:190
 msgid "Comments:"
 msgstr "Մեկնաբանություններ՝"
 
@@ -267,71 +266,71 @@ msgstr "Վայր՝"
 msgid "No Reminders"
 msgstr "Հիշեցումներ չկան"
 
-#: src/EventEdition/ReminderPanel.vala:45
+#: src/EventEdition/ReminderPanel.vala:43
 msgid "Add Reminder"
 msgstr "Ավելացնել հիշեցում"
 
-#: src/EventEdition/ReminderPanel.vala:167
+#: src/EventEdition/ReminderPanel.vala:165
 msgid "At time of event"
 msgstr "Իրադարձության պահին"
 
-#: src/EventEdition/ReminderPanel.vala:168
+#: src/EventEdition/ReminderPanel.vala:166
 msgid "1 minute before"
 msgstr "1 րոպե առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:169
+#: src/EventEdition/ReminderPanel.vala:167
 msgid "5 minutes before"
 msgstr "5 րոպե առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:170
+#: src/EventEdition/ReminderPanel.vala:168
 msgid "10 minutes before"
 msgstr "10 րոպե առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:171
+#: src/EventEdition/ReminderPanel.vala:169
 msgid "15 minutes before"
 msgstr "15 րոպե առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:172
+#: src/EventEdition/ReminderPanel.vala:170
 msgid "20 minutes before"
 msgstr "20 րոպե առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:173
+#: src/EventEdition/ReminderPanel.vala:171
 msgid "25 minutes before"
 msgstr "25 րոպե առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:174
+#: src/EventEdition/ReminderPanel.vala:172
 msgid "30 minutes before"
 msgstr "30 րոպե առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:175
+#: src/EventEdition/ReminderPanel.vala:173
 msgid "45 minutes before"
 msgstr "45 րոպե առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:176
+#: src/EventEdition/ReminderPanel.vala:174
 msgid "1 hour before"
 msgstr "1 ժամ առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:177
+#: src/EventEdition/ReminderPanel.vala:175
 msgid "2 hours before"
 msgstr "2 ժամ առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:178
+#: src/EventEdition/ReminderPanel.vala:176
 msgid "3 hours before"
 msgstr "3 ժամ առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:179
+#: src/EventEdition/ReminderPanel.vala:177
 msgid "12 hours before"
 msgstr "12 ժամ առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:180
+#: src/EventEdition/ReminderPanel.vala:178
 msgid "24 hours before"
 msgstr "24 ժամ առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:181
+#: src/EventEdition/ReminderPanel.vala:179
 msgid "2 days before"
 msgstr "2 օր առաջ"
 
-#: src/EventEdition/ReminderPanel.vala:182
+#: src/EventEdition/ReminderPanel.vala:180
 msgid "1 week before"
 msgstr "1 շաբաթ առաջ"
 
@@ -420,11 +419,11 @@ msgstr "Կիր"
 msgid "The same day every month"
 msgstr "Ամեն ամսվա նույն օրը"
 
-#: src/EventEdition/RepeatPanel.vala:146
+#: src/EventEdition/RepeatPanel.vala:148
 msgid "Exceptions:"
 msgstr "Բացառություններ՝"
 
-#: src/EventEdition/RepeatPanel.vala:148
+#: src/EventEdition/RepeatPanel.vala:150
 msgid "No Exceptions"
 msgstr "Բացառություններ չկան"
 
@@ -447,179 +446,179 @@ msgid "Year"
 msgid_plural "Years"
 msgstr[0] "Տարի"
 
-#: src/EventEdition/RepeatPanel.vala:397
+#: src/EventEdition/RepeatPanel.vala:413
 msgid "Every last Sunday"
 msgstr "Ամեն ամսվա վերջին կիրակի"
 
-#: src/EventEdition/RepeatPanel.vala:400
+#: src/EventEdition/RepeatPanel.vala:416
 msgid "Every last Monday"
 msgstr "Ամեն ամսվա վերջին երկուշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:403
+#: src/EventEdition/RepeatPanel.vala:419
 msgid "Every last Tuesday"
 msgstr "Ամեն ամսվա վերջին երեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:406
+#: src/EventEdition/RepeatPanel.vala:422
 msgid "Every last Wednesday"
 msgstr "Ամեն ամսվա վերջին չորեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:409
+#: src/EventEdition/RepeatPanel.vala:425
 msgid "Every last Thursday"
 msgstr "Ամեն ամսվա վերջին հինգշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:412
+#: src/EventEdition/RepeatPanel.vala:428
 msgid "Every last Friday"
 msgstr "Ամեն ամսվա վերջին ուրբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:415
+#: src/EventEdition/RepeatPanel.vala:431
 msgid "Every last Saturday"
 msgstr "Ամեն ամսվա վերջին շաբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:422
+#: src/EventEdition/RepeatPanel.vala:438
 msgid "Every first Sunday"
 msgstr "Ամեն ամսվա առաջին կիրակի"
 
-#: src/EventEdition/RepeatPanel.vala:425
+#: src/EventEdition/RepeatPanel.vala:441
 msgid "Every first Monday"
 msgstr "Ամեն ամսվա առաջին երկուշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:428
+#: src/EventEdition/RepeatPanel.vala:444
 msgid "Every first Tuesday"
 msgstr "Ամեն ամսվա առաջին երեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:431
+#: src/EventEdition/RepeatPanel.vala:447
 msgid "Every first Wednesday"
 msgstr "Ամեն ամսվա առաջին չորեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:434
+#: src/EventEdition/RepeatPanel.vala:450
 msgid "Every first Thursday"
 msgstr "Ամեն ամսվա առաջին հինգշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:437
+#: src/EventEdition/RepeatPanel.vala:453
 msgid "Every first Friday"
 msgstr "Ամեն ամսվա առաջին ուրբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:440
+#: src/EventEdition/RepeatPanel.vala:456
 msgid "Every first Saturday"
 msgstr "Ամեն ամսվա առաջին շաբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:447
+#: src/EventEdition/RepeatPanel.vala:463
 msgid "Every second Sunday"
 msgstr "Ամեն ամսվա երկրորդ կիրակի"
 
-#: src/EventEdition/RepeatPanel.vala:450
+#: src/EventEdition/RepeatPanel.vala:466
 msgid "Every second Monday"
 msgstr "Ամեն ամսվա երկրորդ երկուշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:453
+#: src/EventEdition/RepeatPanel.vala:469
 msgid "Every second Tuesday"
 msgstr "Ամեն ամսվա երկրորդ երեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:456
+#: src/EventEdition/RepeatPanel.vala:472
 msgid "Every second Wednesday"
 msgstr "Ամեն ամսվա երկրորդ չորեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:459
+#: src/EventEdition/RepeatPanel.vala:475
 msgid "Every second Thursday"
 msgstr "Ամեն ամսվա երկրորդ հինգշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:462
+#: src/EventEdition/RepeatPanel.vala:478
 msgid "Every second Friday"
 msgstr "Ամեն ամսվա երկրորդ ուրբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:465
+#: src/EventEdition/RepeatPanel.vala:481
 msgid "Every second Saturday"
 msgstr "Ամեն ամսվա երկրորդ շաբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:472
+#: src/EventEdition/RepeatPanel.vala:488
 msgid "Every third Sunday"
 msgstr "Ամեն ամսվա երրորդ կիրակի"
 
-#: src/EventEdition/RepeatPanel.vala:475
+#: src/EventEdition/RepeatPanel.vala:491
 msgid "Every third Monday"
 msgstr "Ամեն ամսվա երրորդ երկուշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:478
+#: src/EventEdition/RepeatPanel.vala:494
 msgid "Every third Tuesday"
 msgstr "Ամեն ամսվա երրորդ երեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:481
+#: src/EventEdition/RepeatPanel.vala:497
 msgid "Every third Wednesday"
 msgstr "Ամեն ամսվա երրորդ չորեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:484
+#: src/EventEdition/RepeatPanel.vala:500
 msgid "Every third Thursday"
 msgstr "Ամեն ամսվա երրորդ հինգշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:487
+#: src/EventEdition/RepeatPanel.vala:503
 msgid "Every third Friday"
 msgstr "Ամեն ամսվա երրորդ ուրբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:490
+#: src/EventEdition/RepeatPanel.vala:506
 msgid "Every third Saturday"
 msgstr "Ամեն ամսվա երրորդ շաբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:497
+#: src/EventEdition/RepeatPanel.vala:513
 msgid "Every fourth Sunday"
 msgstr "Ամեն ամսվա չորրորդ կիրակի"
 
-#: src/EventEdition/RepeatPanel.vala:500
+#: src/EventEdition/RepeatPanel.vala:516
 msgid "Every fourth Monday"
 msgstr "Ամեն ամսվա չորրորդ երկուշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:503
+#: src/EventEdition/RepeatPanel.vala:519
 msgid "Every fourth Tuesday"
 msgstr "Ամեն ամսվա չորրորդ երեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:506
+#: src/EventEdition/RepeatPanel.vala:522
 msgid "Every fourth Wednesday"
 msgstr "Ամեն ամսվա չորրորդ չորեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:509
+#: src/EventEdition/RepeatPanel.vala:525
 msgid "Every fourth Thursday"
 msgstr "Ամեն ամսվա չորրորդ հինգշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:512
+#: src/EventEdition/RepeatPanel.vala:528
 msgid "Every fourth Friday"
 msgstr "Ամեն ամսվա չորրորդ ուրբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:515
+#: src/EventEdition/RepeatPanel.vala:531
 msgid "Every fourth Saturday"
 msgstr "Ամեն ամսվա չորրորդ շաբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:522
+#: src/EventEdition/RepeatPanel.vala:538
 msgid "Every fifth Sunday"
 msgstr "Ամեն ամսվա հինգերորդ կիրակի"
 
-#: src/EventEdition/RepeatPanel.vala:525
+#: src/EventEdition/RepeatPanel.vala:541
 msgid "Every fifth Monday"
 msgstr "Ամեն ամսվա հինգերորդ երկուշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:528
+#: src/EventEdition/RepeatPanel.vala:544
 msgid "Every fifth Tuesday"
 msgstr "Ամեն ամսվա հինգերորդ երեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:531
+#: src/EventEdition/RepeatPanel.vala:547
 msgid "Every fifth Wednesday"
 msgstr "Ամեն ամսվա հինգերորդ չորեքշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:534
+#: src/EventEdition/RepeatPanel.vala:550
 msgid "Every fifth Thursday"
 msgstr "Ամեն ամսվա հինգերորդ հինգշաբթի"
 
-#: src/EventEdition/RepeatPanel.vala:537
+#: src/EventEdition/RepeatPanel.vala:553
 msgid "Every fifth Friday"
 msgstr "Ամեն ամսվա հինգերորդ ուրբաթ"
 
-#: src/EventEdition/RepeatPanel.vala:540
+#: src/EventEdition/RepeatPanel.vala:556
 msgid "Every fifth Saturday"
 msgstr "Ամեն ամսվա հինգերորդ շաբաթ"
 
-#: src/Grid/CalendarView.vala:65
+#: src/Grid/CalendarView.vala:63
 msgid "Network Not Available."
 msgstr "Ցանցը հասանելի չէ։"
 
-#: src/Grid/CalendarView.vala:66
+#: src/Grid/CalendarView.vala:64
 msgid ""
 "Connect to the Internet to see additional details and new events from online "
 "calendars."
@@ -627,37 +626,38 @@ msgstr ""
 "Միացեք համացանցին՝ լրացուցիչ մանրամասներն ու առցանց օրացույցների նոր "
 "իրադարձությունները տեսնելու համար։"
 
-#: src/Grid/CalendarView.vala:77
+#: src/Grid/CalendarView.vala:75
 msgid "Network Settings…"
 msgstr "Ցանցի կարգավորումներ…"
 
-#: src/Grid/CalendarView.vala:86
+#: src/Grid/CalendarView.vala:84
 msgid "Go to today's date"
 msgstr "Անցնել այսօրվա ամսաթվին"
 
-#: src/Grid/CalendarView.vala:105
+#: src/Grid/CalendarView.vala:110
 msgid "Manage Calendars"
 msgstr "Կարգավորել օրացույցները"
 
-#: src/Grid/CalendarView.vala:203 src/Widgets/SourcePopover.vala:53
+#: src/Grid/CalendarView.vala:210 src/Widgets/SourcePopover.vala:53
 msgid "Export Calendar…"
 msgstr "Արտահանել օրացույցը…"
 
-#: src/Grid/CalendarView.vala:206 src/SourceDialog/SourceDialog.vala:282
+#: src/Grid/CalendarView.vala:211 src/SourceDialog/SourceDialog.vala:279
 msgid "Save"
 msgstr "Պահպանել"
 
-#: src/Grid/CalendarView.vala:211
+#: src/Grid/CalendarView.vala:213
 msgid "calendar.ics"
 msgstr "calendar.ics"
 
-#: src/Grid/WeekLabels.vala:69 src/Grid/Header.vala:77
+#: src/Grid/WeekLabels.vala:66 src/Grid/Header.vala:70
 msgid "Show Week Numbers"
 msgstr "Ցույց տալ շաբաթների համարները"
 
-#: src/Grid/VAutoHider.vala:92
-#, c-format
-msgid "%i more…"
+#: src/Grid/VAutoHider.vala:63 src/Grid/VAutoHider.vala:113
+#, fuzzy, c-format
+#| msgid "%i more…"
+msgid "%u more…"
 msgstr "Եվս %i…"
 
 #: src/SourceDialog/SourceDialog.vala:56
@@ -724,37 +724,37 @@ msgstr "Գույն"
 msgid "Mark as default calendar"
 msgstr "Նշել որպես լռելյայն օրացույց"
 
-#: src/SourceDialog/SourceDialog.vala:277
+#: src/SourceDialog/SourceDialog.vala:274
 msgid "Create Calendar"
 msgstr "Ստեղծել օրացույց"
 
 #. /Translators: Give a list of appointment related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:69
+#: src/Widgets/AgendaEventRow.vala:66
 msgid "appointment;meeting"
 msgstr "հանդիպում;ժողով;appointment;meeting"
 
 #. /Translators: Give a list of celebration (party) related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:74
+#: src/Widgets/AgendaEventRow.vala:71
 msgid "birthday;anniversary;party"
 msgstr "ծնունդ;ծննդյան օր;տարեդարձ;խնջույք;birthday;anniversary;party"
 
 #. /Translators: Give a list of voice call related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:79
+#: src/Widgets/AgendaEventRow.vala:76
 msgid "call;phone;telephone;ring"
 msgstr "զանգ;հեռախոս;զանգահարել;call;phone;telephone;ring"
 
 #. /Translators: Give a list of social drinking related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:84
+#: src/Widgets/AgendaEventRow.vala:81
 msgid "bar;cocktails;drinks;happy hour"
 msgstr "բար;կոկտեյլ;խմիչք;bar;cocktails;drinks;happy hour"
 
 #. /Translators: Give a list of car driving related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:89
+#: src/Widgets/AgendaEventRow.vala:86
 msgid "car;drive;driving;road trip;"
 msgstr ""
 "մեքենա;վարել;ճանապարհորդություն;ճանապարհային "
@@ -762,64 +762,62 @@ msgstr ""
 
 #. /Translators: Give a list of air travel related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:94
+#: src/Widgets/AgendaEventRow.vala:91
 msgid "flight;airport;"
 msgstr "թռիչք;օդանավակայան;flight;airport;"
 
 #. /Translators: Give a list of food consumption related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:99
+#: src/Widgets/AgendaEventRow.vala:96
 msgid "breakfast;brunch;dinner;lunch;supper;steakhouse;burger;meal;barbecue"
-msgstr ""
-"նախաճաշ;ճաշ;լանչ;ընթրիք;բուրգեր;խորոված;breakfast;brunch;dinner;lunch;supper;steakhouse;burger;meal;barbecue"
+msgstr "նախաճաշ;ճաշ;լանչ;ընթրիք;բուրգեր;խորոված;breakfast;brunch;dinner;lunch;supper;steakhouse;burger;meal;barbecue"
 
 #. /Translators: Give a list of law related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:104
+#: src/Widgets/AgendaEventRow.vala:101
 msgid "court;jury;tax;attorney;lawyer;contract"
-msgstr ""
-"դատարան;դատավարություն;դատական;հարկ;փաստաբան;իրավաբան;պայմանագիր;court;jury;tax;attorney;lawyer;contract"
+msgstr "դատարան;դատավարություն;դատական;հարկ;փաստաբան;իրավաբան;պայմանագիր;court;jury;tax;attorney;lawyer;contract"
 
 #. /Translators: Give a list of movie (film) related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:109
+#: src/Widgets/AgendaEventRow.vala:106
 msgid "movie;film"
 msgstr "ֆիլմ;կինո;movie;film"
 
 #. /Translators: Give a list of wedding related keywords, separated by semicolons.
 #. /The number of words can differ from US English and need not be a direct translation.
-#: src/Widgets/AgendaEventRow.vala:114
+#: src/Widgets/AgendaEventRow.vala:111
 msgid "wedding"
 msgstr "հարսանիք;wedding"
 
 #. TRANSLATORS: A range from start date to end date i.e. "Friday, Dec 21–Saturday, Dec 22"
-#: src/Widgets/AgendaEventRow.vala:353
+#: src/Widgets/AgendaEventRow.vala:344
 #, c-format
 msgctxt "date-range"
 msgid "%s–%s"
 msgstr "%s–%s"
 
 #. TRANSLATORS: A range from start date and time to end date and time i.e. "Friday, Dec 21, 7:00 PM–Saturday, Dec 22, 12:00 AM"
-#: src/Widgets/AgendaEventRow.vala:357
+#: src/Widgets/AgendaEventRow.vala:348
 #, c-format
 msgid "%s, %s–%s, %s"
 msgstr "%s, %s–%s, %s"
 
 #. TRANSLATORS: A range from start time to end time i.e. "7:00 PM–9:00 PM"
-#: src/Widgets/AgendaEventRow.vala:372
+#: src/Widgets/AgendaEventRow.vala:363
 #, c-format
 msgctxt "time-range"
 msgid "%s–%s"
 msgstr "%s–%s"
 
 #. TRANSLATORS: A single time from the start date i.e. "Friday, Dec 21 at 7:00 PM"
-#: src/Widgets/AgendaEventRow.vala:381
+#: src/Widgets/AgendaEventRow.vala:372
 #, c-format
 msgid "%s at %s"
 msgstr "%s, ժամը %s"
 
 #. TRANSLATORS: A range from start date and time to end time i.e. "Friday, Dec 21, 7:00 PM–9:00 PM"
-#: src/Widgets/AgendaEventRow.vala:385
+#: src/Widgets/AgendaEventRow.vala:376
 #, c-format
 msgid "%s, %s–%s"
 msgstr "%s, %s–%s"
@@ -828,11 +826,11 @@ msgstr "%s, %s–%s"
 msgid "Search Calendars"
 msgstr "Որոնել օրացույցներ"
 
-#: src/Widgets/CalendarChooser.vala:57
+#: src/Widgets/CalendarChooser.vala:56
 msgid "No Results"
 msgstr "Արդյունքներ չկան"
 
-#: src/Widgets/CalendarChooser.vala:58
+#: src/Widgets/CalendarChooser.vala:57
 msgid "Try changing search terms."
 msgstr "Փորձեք փոխել որոնման բառերը։"
 
@@ -912,11 +910,11 @@ msgstr "Ներմուծել iCalendar ֆայլ…"
 msgid "Online Accounts Settings…"
 msgstr "Առցանց հաշիվների կարգավորումներ…"
 
-#: src/Widgets/SourcePopover.vala:85
+#: src/Widgets/SourcePopover.vala:84
 msgid "Select ICS File to Import"
 msgstr "Ընտրեք ներմուծվող ICS ֆայլը"
 
-#: src/Widgets/SourcePopover.vala:88
+#: src/Widgets/SourcePopover.vala:85
 msgid "Open"
 msgstr "Բացել"
 
@@ -932,7 +930,7 @@ msgstr "Հնարավոր չէ խմբագրել"
 msgid "Undo"
 msgstr "Հետարկել"
 
-#: src/Widgets/SourceRow.vala:94 src/Widgets/SourceRow.vala:175
+#: src/Widgets/SourceRow.vala:94 src/Widgets/SourceRow.vala:171
 #, c-format
 msgid "\"%s\" removed"
 msgstr "«%s»-ը հեռացվել է"
