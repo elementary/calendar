@@ -26,8 +26,8 @@ Homepage: https://github.com/elementary/calendar
 
 Package: io.elementary.calendar
 Architecture: any
-Breaks: maya-calendar (<< 8.0.2)
-Replaces: maya-calendar (<< 8.0.2)
+Breaks: maya-calendar (<< 9.0.0)
+Replaces: maya-calendar (<< 9.0.0)
 Depends: libmaya-calendar0 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}

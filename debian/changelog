@@ -1,3 +1,9 @@
+io.elementary.calendar (9.0.0) resolute; urgency=medium
+
+  * Release 9.0.0
+
+ -- Danielle Foré <danielle@elementary.io>  Sun, 13 Dec 2026 11:01:11 -0800
+
 io.elementary.calendar (8.0.2) jammy; urgency=medium
 
   * Release 8.0.2 (#952)
