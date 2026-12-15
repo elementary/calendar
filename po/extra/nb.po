@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-13 17:04+0000\n"
+"POT-Creation-Date: 2026-12-08 21:05+0000\n"
 "PO-Revision-Date: 2024-07-05 14:16+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://l10n.elementary.io/projects/"
@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Weblate 5.6.2\n"
 "X-Launchpad-Export-Date: 2016-11-07 06:16+0000\n"
 
-#: data/calendar.metainfo.xml.in:10 data/io.elementary.calendar.desktop.in:4
-#: data/io.elementary.calendar.desktop.in:5
+#: data/calendar.metainfo.xml.in:10 data/io.elementary.calendar.desktop.in:3
+#: data/io.elementary.calendar.desktop.in:4
 msgid "Calendar"
 msgstr "Kalender"
 
-#: data/calendar.metainfo.xml.in:11 data/io.elementary.calendar.desktop.in:6
+#: data/calendar.metainfo.xml.in:11 data/io.elementary.calendar.desktop.in:5
 msgid "View and schedule events"
 msgstr "Vis og planlegg begivenheter"
 
@@ -43,49 +43,55 @@ msgstr ""
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/calendar.metainfo.xml.in:60 data/calendar.metainfo.xml.in:70
-#: data/calendar.metainfo.xml.in:84 data/calendar.metainfo.xml.in:96
-#: data/calendar.metainfo.xml.in:108
+#: data/calendar.metainfo.xml.in:60 data/calendar.metainfo.xml.in:74
+#: data/calendar.metainfo.xml.in:93 data/calendar.metainfo.xml.in:103
+#: data/calendar.metainfo.xml.in:117 data/calendar.metainfo.xml.in:129
+#: data/calendar.metainfo.xml.in:141
 msgid "Minor Updates:"
 msgstr "Småoppdateringer:"
 
-#: data/calendar.metainfo.xml.in:62
-msgid "Improve screen reader support"
-msgstr ""
-
-#: data/calendar.metainfo.xml.in:63 data/calendar.metainfo.xml.in:73
-#: data/calendar.metainfo.xml.in:86 data/calendar.metainfo.xml.in:98
-#: data/calendar.metainfo.xml.in:111
-msgid "Updated translations"
-msgstr "Nye oversettelser"
-
-#: data/calendar.metainfo.xml.in:72
-msgid "New flatter design"
-msgstr ""
-
-#: data/calendar.metainfo.xml.in:110
+#: data/calendar.metainfo.xml.in:62 data/calendar.metainfo.xml.in:143
 msgid "Updated app icon"
 msgstr "Oppdatert programikon"
 
-#: data/calendar.metainfo.xml.in:118
+#: data/calendar.metainfo.xml.in:63 data/calendar.metainfo.xml.in:78
+#: data/calendar.metainfo.xml.in:96 data/calendar.metainfo.xml.in:106
+#: data/calendar.metainfo.xml.in:119 data/calendar.metainfo.xml.in:131
+#: data/calendar.metainfo.xml.in:144
+msgid "Updated translations"
+msgstr "Nye oversettelser"
+
+#: data/calendar.metainfo.xml.in:76 data/calendar.metainfo.xml.in:95
+msgid "Improve screen reader support"
+msgstr ""
+
+#: data/calendar.metainfo.xml.in:77
+msgid "Improve touch screen support"
+msgstr ""
+
+#: data/calendar.metainfo.xml.in:105
+msgid "New flatter design"
+msgstr ""
+
+#: data/calendar.metainfo.xml.in:151
 msgid "Features:"
 msgstr "Funksjoner:"
 
-#: data/calendar.metainfo.xml.in:120
+#: data/calendar.metainfo.xml.in:153
 msgid "Ask for confirmation before deleting events"
 msgstr "Spør om bekreftelse før sletting av begivenheter"
 
-#: data/calendar.metainfo.xml.in:121
+#: data/calendar.metainfo.xml.in:154
 #, fuzzy
 msgid ""
 "Follow email and web links in the event description with Control + Click"
 msgstr "Følg e-post og vev-lenker i begivenhetsbeskrivelse med Control+klikk"
 
-#: data/calendar.metainfo.xml.in:123
+#: data/calendar.metainfo.xml.in:156
 msgid "Fixes:"
 msgstr "Fikser:"
 
-#: data/calendar.metainfo.xml.in:125
+#: data/calendar.metainfo.xml.in:158
 msgid ""
 "Disabled checkbox \"Mark as default calendar\" in calendar settings, if the "
 "calendar is read-only"
@@ -93,19 +99,19 @@ msgstr ""
 "Avskrudd avkryssningsboks «Marker som forvalgt kalender» i "
 "kalenderinnstillinger, hvis kalenderen er skrivebeskyttet"
 
-#: data/calendar.metainfo.xml.in:126
+#: data/calendar.metainfo.xml.in:159
 msgid "Removed no longer needed sandbox permission for accounts service"
 msgstr "Fjernet behov for sandkasse-tilgang for kontotjeneste"
 
-#: data/calendar.metainfo.xml.in:127
+#: data/calendar.metainfo.xml.in:160
 msgid "Fixed potential memory leak"
 msgstr "Fikset mulig minnelekkasje"
 
-#: data/io.elementary.calendar.desktop.in:13
+#: data/io.elementary.calendar.desktop.in:12
 msgid "Maya;Planner;Dates;Days;Events;Calendar;ics;caldav;evolution;"
 msgstr "Maya;Planlegger;Datoer;Dager;Begivenheter;Kalender;ics,CalDAV;Evolution;"
 
-#: data/io.elementary.calendar.desktop.in:18
+#: data/io.elementary.calendar.desktop.in:17
 msgid "Add Event"
 msgstr "Opprett begivenhet"
 
