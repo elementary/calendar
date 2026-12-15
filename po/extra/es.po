@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 21:05+0000\n"
-"PO-Revision-Date: 2025-11-06 01:55+0000\n"
+"PO-Revision-Date: 2026-12-13 13:04+0000\n"
 "Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/calendar/"
 "extra/es/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-02-10 05:35+0000\n"
 
 #: data/calendar.metainfo.xml.in:10 data/io.elementary.calendar.desktop.in:3
@@ -64,10 +64,8 @@ msgid "Improve screen reader support"
 msgstr "Se mejoró el soporte para lectores de pantalla"
 
 #: data/calendar.metainfo.xml.in:77
-#, fuzzy
-#| msgid "Improve screen reader support"
 msgid "Improve touch screen support"
-msgstr "Se mejoró el soporte para lectores de pantalla"
+msgstr "Se mejoró el soporte para pantallas táctiles"
 
 #: data/calendar.metainfo.xml.in:105
 msgid "New flatter design"
