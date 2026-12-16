@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 21:05+0000\n"
-"PO-Revision-Date: 2026-11-27 01:42+0000\n"
+"PO-Revision-Date: 2026-12-17 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/calendar/"
 "extra/hy/>\n"
@@ -63,10 +63,8 @@ msgid "Improve screen reader support"
 msgstr "Բարելավվել է էկրանի ընթերցիչի աջակցությունը"
 
 #: data/calendar.metainfo.xml.in:77
-#, fuzzy
-#| msgid "Improve screen reader support"
 msgid "Improve touch screen support"
-msgstr "Բարելավվել է էկրանի ընթերցիչի աջակցությունը"
+msgstr "Բարելավվել է էկրանի աջակցությունը"
 
 #: data/calendar.metainfo.xml.in:105
 msgid "New flatter design"
