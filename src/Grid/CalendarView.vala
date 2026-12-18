@@ -40,11 +40,75 @@ public class Maya.View.CalendarView : Gtk.Box {
     }
 
     construct {
+        var import_action = new SimpleAction ("import", null);
+        import_action.activate.connect (() => {
+            var ics_filter = new Gtk.FileFilter ();
+            ics_filter.add_mime_type ("application/ics");
+
+            var file_dialog = new Gtk.FileDialog () {
+                title = _("Select ICS File to Import"),
+                accept_label = _("Open"),
+                default_filter = ics_filter
+            };
+
+            var main_window = ((Gtk.Application) GLib.Application.get_default ()).active_window;
+
+            file_dialog.open_multiple.begin (main_window, null, (obj, res) => {
+                GLib.File[] files = null;
+                try {
+                    var file_model = file_dialog.open_multiple.end (res);
+                    for (int i; i < file_model.get_n_items (); i++) {
+                        files += (File) file_model.get_item (i);
+                    }
+                } catch (Error e) {
+                    if (e.matches (Gtk.DialogError.quark (), Gtk.DialogError.DISMISSED)) {
+                        return;
+                    }
+
+                    critical (e.message);
+                    return;
+                }
+
+                var dialog = new Maya.View.ImportDialog (files) {
+                    modal = true,
+                    transient_for = main_window
+                };
+                dialog.present ();
+            });
+        });
+
         var export_action = new SimpleAction ("export", null);
         export_action.activate.connect (action_export);
 
+        var new_action = new SimpleAction ("new", null);
+        new_action.activate.connect (() => {
+            var src_dialog = new Maya.View.SourceDialog () {
+                modal = true,
+                transient_for = ((Gtk.Application) GLib.Application.get_default ()).active_window
+            };
+
+            src_dialog.go_back.connect (() => {
+                src_dialog.close ();
+            });
+
+            src_dialog.present ();
+        });
+
+        var accounts_action = new SimpleAction ("accounts", null);
+        accounts_action.activate.connect (() => {
+            try {
+                AppInfo.launch_default_for_uri ("settings://accounts/online", null);
+            } catch (Error e) {
+                warning ("Failed to open account settings: %s", e.message);
+            }
+        });
+
+
         var action_group = new SimpleActionGroup ();
+        action_group.add_action (accounts_action);
         action_group.add_action (export_action);
+        action_group.add_action (import_action);
+        action_group.add_action (new_action);
 
         insert_action_group (ACTION_GROUP_PREFIX, action_group);
 
@@ -99,17 +163,14 @@ public class Maya.View.CalendarView : Gtk.Box {
         var source_popover = new Calendar.Widgets.SourcePopover ();
 
         var menu_button = new Gtk.MenuButton () {
-            // FIXME: Workaround for stylesheet bug
-            child = new Gtk.Image.from_icon_name ("open-menu") {
-                icon_size = LARGE
-            },
             has_frame = false,
             popover = source_popover,
             primary = true,
             tooltip_markup = ("%s\n" + Granite.TOOLTIP_SECONDARY_TEXT_MARKUP).printf (
                 _("Manage Calendars"),
                 "F10"
-            )
+            ),
+            valign = CENTER
         };
 
         header_bar = new Adw.HeaderBar () {
