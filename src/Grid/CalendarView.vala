@@ -163,14 +163,17 @@ public class Maya.View.CalendarView : Gtk.Box {
         var source_popover = new Calendar.Widgets.SourcePopover ();
 
         var menu_button = new Gtk.MenuButton () {
+            // FIXME: Workaround for stylesheet bug
+            child = new Gtk.Image.from_icon_name ("open-menu") {
+                icon_size = LARGE
+            },
             has_frame = false,
             popover = source_popover,
             primary = true,
             tooltip_markup = ("%s\n" + Granite.TOOLTIP_SECONDARY_TEXT_MARKUP).printf (
                 _("Manage Calendars"),
                 "F10"
-            ),
-            valign = CENTER
+            )
         };
 
         header_bar = new Adw.HeaderBar () {
