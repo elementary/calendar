@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 21:05+0000\n"
+"POT-Creation-Date: 2026-12-19 04:01+0000\n"
 "PO-Revision-Date: 2020-07-17 12:12+0000\n"
 "Last-Translator: Martin Myrvold <myrvold.martin@gmail.com>\n"
 "Language-Team: Norwegian Nynorsk <https://l10n.elementary.io/projects/"
@@ -629,37 +629,46 @@ msgstr "Kvar femte fredag"
 msgid "Every fifth Saturday"
 msgstr "Kvar femte laurdag"
 
-#: src/Grid/CalendarView.vala:63
+#: src/Grid/CalendarView.vala:49
+#, fuzzy
+msgid "Select ICS File to Import"
+msgstr "Vel ein kalender å importere til"
+
+#: src/Grid/CalendarView.vala:50
+msgid "Open"
+msgstr ""
+
+#: src/Grid/CalendarView.vala:127
 msgid "Network Not Available."
 msgstr ""
 
-#: src/Grid/CalendarView.vala:64
+#: src/Grid/CalendarView.vala:128
 msgid ""
 "Connect to the Internet to see additional details and new events from online "
 "calendars."
 msgstr ""
 
-#: src/Grid/CalendarView.vala:75
+#: src/Grid/CalendarView.vala:139
 msgid "Network Settings…"
 msgstr ""
 
-#: src/Grid/CalendarView.vala:84
+#: src/Grid/CalendarView.vala:148
 msgid "Go to today's date"
 msgstr "Gå til i dag"
 
-#: src/Grid/CalendarView.vala:110
+#: src/Grid/CalendarView.vala:174
 msgid "Manage Calendars"
 msgstr "Organiser kalendarar"
 
-#: src/Grid/CalendarView.vala:210 src/Widgets/SourcePopover.vala:53
+#: src/Grid/CalendarView.vala:274 src/Widgets/SourcePopover.vala:55
 msgid "Export Calendar…"
 msgstr "Eksporter kalender…"
 
-#: src/Grid/CalendarView.vala:211 src/SourceDialog/SourceDialog.vala:279
+#: src/Grid/CalendarView.vala:275 src/SourceDialog/SourceDialog.vala:279
 msgid "Save"
 msgstr "Lagra"
 
-#: src/Grid/CalendarView.vala:213
+#: src/Grid/CalendarView.vala:277
 msgid "calendar.ics"
 msgstr "kalendar.ics"
 
@@ -667,7 +676,7 @@ msgstr "kalendar.ics"
 msgid "Show Week Numbers"
 msgstr "Vis vekenummer"
 
-#: src/Grid/VAutoHider.vala:63 src/Grid/VAutoHider.vala:113
+#: src/Grid/VAutoHider.vala:84 src/Grid/VAutoHider.vala:134
 #, fuzzy, c-format
 #| msgid "%u more…"
 msgid "%u more…"
@@ -923,26 +932,17 @@ msgstr "Fjern hending"
 msgid "Remove"
 msgstr "Fjern"
 
-#: src/Widgets/SourcePopover.vala:44
+#: src/Widgets/SourcePopover.vala:45
 msgid "Add New Calendar…"
 msgstr "Legg til ny kalender…"
 
-#: src/Widgets/SourcePopover.vala:48
+#: src/Widgets/SourcePopover.vala:50
 #, fuzzy
 msgid "Import iCalendar File…"
 msgstr "Eksporter kalender…"
 
-#: src/Widgets/SourcePopover.vala:57
+#: src/Widgets/SourcePopover.vala:60
 msgid "Online Accounts Settings…"
-msgstr ""
-
-#: src/Widgets/SourcePopover.vala:84
-#, fuzzy
-msgid "Select ICS File to Import"
-msgstr "Vel ein kalender å importere til"
-
-#: src/Widgets/SourcePopover.vala:85
-msgid "Open"
 msgstr ""
 
 #: src/Widgets/SourceRow.vala:67

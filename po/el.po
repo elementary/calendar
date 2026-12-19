@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 21:05+0000\n"
+"POT-Creation-Date: 2026-12-19 04:01+0000\n"
 "PO-Revision-Date: 2026-07-25 23:01+0000\n"
 "Last-Translator: Jim Spentzos <jimspentzos2000@gmail.com>\n"
 "Language-Team: Greek <https://l10n.elementaryos.org/projects/calendar/"
@@ -626,37 +626,46 @@ msgstr "Κάθε πέμπτη Παρασκευή"
 msgid "Every fifth Saturday"
 msgstr "Κάθε πέμπτο Σάββατο"
 
-#: src/Grid/CalendarView.vala:63
+#: src/Grid/CalendarView.vala:49
+#, fuzzy
+msgid "Select ICS File to Import"
+msgstr "Επιλέξτε τα προς εμφάνιση ημερολόγια"
+
+#: src/Grid/CalendarView.vala:50
+msgid "Open"
+msgstr "Άνοιγμα"
+
+#: src/Grid/CalendarView.vala:127
 msgid "Network Not Available."
 msgstr ""
 
-#: src/Grid/CalendarView.vala:64
+#: src/Grid/CalendarView.vala:128
 msgid ""
 "Connect to the Internet to see additional details and new events from online "
 "calendars."
 msgstr ""
 
-#: src/Grid/CalendarView.vala:75
+#: src/Grid/CalendarView.vala:139
 msgid "Network Settings…"
 msgstr "Ρυθμίσεις δικτύου…"
 
-#: src/Grid/CalendarView.vala:84
+#: src/Grid/CalendarView.vala:148
 msgid "Go to today's date"
 msgstr "Μετάβαση στη σημερινή ημερομηνία"
 
-#: src/Grid/CalendarView.vala:110
+#: src/Grid/CalendarView.vala:174
 msgid "Manage Calendars"
 msgstr "Διαχείριση Ημερολογίων"
 
-#: src/Grid/CalendarView.vala:210 src/Widgets/SourcePopover.vala:53
+#: src/Grid/CalendarView.vala:274 src/Widgets/SourcePopover.vala:55
 msgid "Export Calendar…"
 msgstr "Εξαγωγή Ημερολογίου…"
 
-#: src/Grid/CalendarView.vala:211 src/SourceDialog/SourceDialog.vala:279
+#: src/Grid/CalendarView.vala:275 src/SourceDialog/SourceDialog.vala:279
 msgid "Save"
 msgstr "Αποθήκευση"
 
-#: src/Grid/CalendarView.vala:213
+#: src/Grid/CalendarView.vala:277
 msgid "calendar.ics"
 msgstr "calendar.ics"
 
@@ -664,7 +673,7 @@ msgstr "calendar.ics"
 msgid "Show Week Numbers"
 msgstr "Εμφάνιση αριθμών εβδομάδας"
 
-#: src/Grid/VAutoHider.vala:63 src/Grid/VAutoHider.vala:113
+#: src/Grid/VAutoHider.vala:84 src/Grid/VAutoHider.vala:134
 #, fuzzy, c-format
 #| msgid "%i more…"
 msgid "%u more…"
@@ -914,26 +923,17 @@ msgstr ""
 msgid "Remove"
 msgstr "Αφαίρεση"
 
-#: src/Widgets/SourcePopover.vala:44
+#: src/Widgets/SourcePopover.vala:45
 msgid "Add New Calendar…"
 msgstr "Προσθήκη νέου ημερολογίου…"
 
-#: src/Widgets/SourcePopover.vala:48
+#: src/Widgets/SourcePopover.vala:50
 msgid "Import iCalendar File…"
 msgstr "Εισαγωγή αρχείου iCalendar…"
 
-#: src/Widgets/SourcePopover.vala:57
+#: src/Widgets/SourcePopover.vala:60
 msgid "Online Accounts Settings…"
 msgstr "Ρυθμίσεις διαδικτυακών λογαριασμών…"
-
-#: src/Widgets/SourcePopover.vala:84
-#, fuzzy
-msgid "Select ICS File to Import"
-msgstr "Επιλέξτε τα προς εμφάνιση ημερολόγια"
-
-#: src/Widgets/SourcePopover.vala:85
-msgid "Open"
-msgstr "Άνοιγμα"
 
 #: src/Widgets/SourceRow.vala:67
 #, fuzzy

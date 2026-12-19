@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 21:05+0000\n"
+"POT-Creation-Date: 2026-12-19 04:01+0000\n"
 "PO-Revision-Date: 2026-10-13 13:03+0000\n"
 "Last-Translator: imgradeone Yan <imgradeone@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -614,37 +614,45 @@ msgstr "每月第五个周五"
 msgid "Every fifth Saturday"
 msgstr "每月第五个周六"
 
-#: src/Grid/CalendarView.vala:63
+#: src/Grid/CalendarView.vala:49
+msgid "Select ICS File to Import"
+msgstr "选择要导入的 ICS 文件"
+
+#: src/Grid/CalendarView.vala:50
+msgid "Open"
+msgstr "打开"
+
+#: src/Grid/CalendarView.vala:127
 msgid "Network Not Available."
 msgstr "网络不可用。"
 
-#: src/Grid/CalendarView.vala:64
+#: src/Grid/CalendarView.vala:128
 msgid ""
 "Connect to the Internet to see additional details and new events from online "
 "calendars."
 msgstr "连线到互联网路来查看更多详细信息和来自在线日历的新事件。"
 
-#: src/Grid/CalendarView.vala:75
+#: src/Grid/CalendarView.vala:139
 msgid "Network Settings…"
 msgstr "网络设置…"
 
-#: src/Grid/CalendarView.vala:84
+#: src/Grid/CalendarView.vala:148
 msgid "Go to today's date"
 msgstr "转到今日"
 
-#: src/Grid/CalendarView.vala:110
+#: src/Grid/CalendarView.vala:174
 msgid "Manage Calendars"
 msgstr "管理日历"
 
-#: src/Grid/CalendarView.vala:210 src/Widgets/SourcePopover.vala:53
+#: src/Grid/CalendarView.vala:274 src/Widgets/SourcePopover.vala:55
 msgid "Export Calendar…"
 msgstr "导出日历…"
 
-#: src/Grid/CalendarView.vala:211 src/SourceDialog/SourceDialog.vala:279
+#: src/Grid/CalendarView.vala:275 src/SourceDialog/SourceDialog.vala:279
 msgid "Save"
 msgstr "保存"
 
-#: src/Grid/CalendarView.vala:213
+#: src/Grid/CalendarView.vala:277
 msgid "calendar.ics"
 msgstr "calendar.ics"
 
@@ -652,7 +660,7 @@ msgstr "calendar.ics"
 msgid "Show Week Numbers"
 msgstr "显示周数"
 
-#: src/Grid/VAutoHider.vala:63 src/Grid/VAutoHider.vala:113
+#: src/Grid/VAutoHider.vala:84 src/Grid/VAutoHider.vala:134
 #, fuzzy, c-format
 #| msgid "%u more…"
 msgid "%u more…"
@@ -894,25 +902,17 @@ msgstr "删除触发"
 msgid "Remove"
 msgstr "删除"
 
-#: src/Widgets/SourcePopover.vala:44
+#: src/Widgets/SourcePopover.vala:45
 msgid "Add New Calendar…"
 msgstr "添加新日历…"
 
-#: src/Widgets/SourcePopover.vala:48
+#: src/Widgets/SourcePopover.vala:50
 msgid "Import iCalendar File…"
 msgstr "导入 iCalendar 文件…"
 
-#: src/Widgets/SourcePopover.vala:57
+#: src/Widgets/SourcePopover.vala:60
 msgid "Online Accounts Settings…"
 msgstr "网络账户设置…"
-
-#: src/Widgets/SourcePopover.vala:84
-msgid "Select ICS File to Import"
-msgstr "选择要导入的 ICS 文件"
-
-#: src/Widgets/SourcePopover.vala:85
-msgid "Open"
-msgstr "打开"
 
 #: src/Widgets/SourceRow.vala:67
 msgid "Not Removable"
