@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 21:05+0000\n"
+"POT-Creation-Date: 2026-12-19 04:01+0000\n"
 "PO-Revision-Date: 2022-08-06 11:01+0000\n"
 "Last-Translator: Jung-Kyu Park <bagjunggyu@gmail.com>\n"
 "Language-Team: Korean <https://l10n.elementary.io/projects/calendar/calendar/"
@@ -620,39 +620,47 @@ msgstr "매 다섯째 금요일"
 msgid "Every fifth Saturday"
 msgstr "매 다섯째 토요일"
 
-#: src/Grid/CalendarView.vala:63
+#: src/Grid/CalendarView.vala:49
+msgid "Select ICS File to Import"
+msgstr "가져올 ICS 파일 선택"
+
+#: src/Grid/CalendarView.vala:50
+msgid "Open"
+msgstr "열기"
+
+#: src/Grid/CalendarView.vala:127
 msgid "Network Not Available."
 msgstr ""
 
-#: src/Grid/CalendarView.vala:64
+#: src/Grid/CalendarView.vala:128
 msgid ""
 "Connect to the Internet to see additional details and new events from online "
 "calendars."
 msgstr ""
 
-#: src/Grid/CalendarView.vala:75
+#: src/Grid/CalendarView.vala:139
 #, fuzzy
 #| msgid "Online Accounts Settings…"
 msgid "Network Settings…"
 msgstr "온라인 계정 설정…"
 
-#: src/Grid/CalendarView.vala:84
+#: src/Grid/CalendarView.vala:148
 msgid "Go to today's date"
 msgstr "오늘 날짜로 가기"
 
-#: src/Grid/CalendarView.vala:110
+#: src/Grid/CalendarView.vala:174
 msgid "Manage Calendars"
 msgstr "달력 관리"
 
-#: src/Grid/CalendarView.vala:210 src/Widgets/SourcePopover.vala:53
+#: src/Grid/CalendarView.vala:274 src/Widgets/SourcePopover.vala:55
 msgid "Export Calendar…"
 msgstr "달력 내보내기…"
 
-#: src/Grid/CalendarView.vala:211 src/SourceDialog/SourceDialog.vala:279
+#: src/Grid/CalendarView.vala:275 src/SourceDialog/SourceDialog.vala:279
 msgid "Save"
 msgstr "저장"
 
-#: src/Grid/CalendarView.vala:213
+#: src/Grid/CalendarView.vala:277
 msgid "calendar.ics"
 msgstr "달력.ics"
 
@@ -660,7 +668,7 @@ msgstr "달력.ics"
 msgid "Show Week Numbers"
 msgstr "몇 번째 주인지 표시"
 
-#: src/Grid/VAutoHider.vala:63 src/Grid/VAutoHider.vala:113
+#: src/Grid/VAutoHider.vala:84 src/Grid/VAutoHider.vala:134
 #, fuzzy, c-format
 #| msgid "%u more…"
 msgid "%u more…"
@@ -915,25 +923,17 @@ msgstr "추가 생성 삭제"
 msgid "Remove"
 msgstr "제거"
 
-#: src/Widgets/SourcePopover.vala:44
+#: src/Widgets/SourcePopover.vala:45
 msgid "Add New Calendar…"
 msgstr "새로운 달력 추가…"
 
-#: src/Widgets/SourcePopover.vala:48
+#: src/Widgets/SourcePopover.vala:50
 msgid "Import iCalendar File…"
 msgstr "iCalendar 파일 가져오기…"
 
-#: src/Widgets/SourcePopover.vala:57
+#: src/Widgets/SourcePopover.vala:60
 msgid "Online Accounts Settings…"
 msgstr "온라인 계정 설정…"
-
-#: src/Widgets/SourcePopover.vala:84
-msgid "Select ICS File to Import"
-msgstr "가져올 ICS 파일 선택"
-
-#: src/Widgets/SourcePopover.vala:85
-msgid "Open"
-msgstr "열기"
 
 #: src/Widgets/SourceRow.vala:67
 msgid "Not Removable"

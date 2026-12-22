@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 21:05+0000\n"
+"POT-Creation-Date: 2026-12-19 04:01+0000\n"
 "PO-Revision-Date: 2024-04-29 01:13+0000\n"
 "Last-Translator: Uwe S <saabisto@gmx.de>\n"
 "Language-Team: German <https://l10n.elementary.io/projects/calendar/calendar/"
@@ -630,11 +630,19 @@ msgstr "Jeden fünften Freitag"
 msgid "Every fifth Saturday"
 msgstr "Jeden fünften Samstag"
 
-#: src/Grid/CalendarView.vala:63
+#: src/Grid/CalendarView.vala:49
+msgid "Select ICS File to Import"
+msgstr "ICS-Datei zum Importieren auswählen"
+
+#: src/Grid/CalendarView.vala:50
+msgid "Open"
+msgstr "Öffnen"
+
+#: src/Grid/CalendarView.vala:127
 msgid "Network Not Available."
 msgstr "Netzwerk nicht verfügbar."
 
-#: src/Grid/CalendarView.vala:64
+#: src/Grid/CalendarView.vala:128
 msgid ""
 "Connect to the Internet to see additional details and new events from online "
 "calendars."
@@ -642,27 +650,27 @@ msgstr ""
 "Verbindung mit dem Internet herstellen, um zusätzliche Einzelheiten und neue "
 "Termine aus Online-Kalendern anzuzeigen."
 
-#: src/Grid/CalendarView.vala:75
+#: src/Grid/CalendarView.vala:139
 msgid "Network Settings…"
 msgstr "Netzwerkeinstellungen …"
 
-#: src/Grid/CalendarView.vala:84
+#: src/Grid/CalendarView.vala:148
 msgid "Go to today's date"
 msgstr "Zum heutigen Datum wechseln"
 
-#: src/Grid/CalendarView.vala:110
+#: src/Grid/CalendarView.vala:174
 msgid "Manage Calendars"
 msgstr "Kalender verwalten"
 
-#: src/Grid/CalendarView.vala:210 src/Widgets/SourcePopover.vala:53
+#: src/Grid/CalendarView.vala:274 src/Widgets/SourcePopover.vala:55
 msgid "Export Calendar…"
 msgstr "Kalender exportieren …"
 
-#: src/Grid/CalendarView.vala:211 src/SourceDialog/SourceDialog.vala:279
+#: src/Grid/CalendarView.vala:275 src/SourceDialog/SourceDialog.vala:279
 msgid "Save"
 msgstr "Speichern"
 
-#: src/Grid/CalendarView.vala:213
+#: src/Grid/CalendarView.vala:277
 msgid "calendar.ics"
 msgstr "Kalender.ics"
 
@@ -670,7 +678,7 @@ msgstr "Kalender.ics"
 msgid "Show Week Numbers"
 msgstr "Kalenderwochen anzeigen"
 
-#: src/Grid/VAutoHider.vala:63 src/Grid/VAutoHider.vala:113
+#: src/Grid/VAutoHider.vala:84 src/Grid/VAutoHider.vala:134
 #, fuzzy, c-format
 #| msgid "%u more…"
 msgid "%u more…"
@@ -918,25 +926,17 @@ msgstr "Ereignis an diesem Tag entfernen"
 msgid "Remove"
 msgstr "Entfernen"
 
-#: src/Widgets/SourcePopover.vala:44
+#: src/Widgets/SourcePopover.vala:45
 msgid "Add New Calendar…"
 msgstr "Kalender hinzufügen …"
 
-#: src/Widgets/SourcePopover.vala:48
+#: src/Widgets/SourcePopover.vala:50
 msgid "Import iCalendar File…"
 msgstr "iCalender-Datei importieren …"
 
-#: src/Widgets/SourcePopover.vala:57
+#: src/Widgets/SourcePopover.vala:60
 msgid "Online Accounts Settings…"
 msgstr "Online-Kontoeinstellungen …"
-
-#: src/Widgets/SourcePopover.vala:84
-msgid "Select ICS File to Import"
-msgstr "ICS-Datei zum Importieren auswählen"
-
-#: src/Widgets/SourcePopover.vala:85
-msgid "Open"
-msgstr "Öffnen"
 
 #: src/Widgets/SourceRow.vala:67
 msgid "Not Removable"
