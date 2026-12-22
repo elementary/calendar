@@ -41,10 +41,12 @@ public class Calendar.Widgets.SourcePopover : Gtk.Popover {
         };
 
         var add_calendar_button = new PopoverMenuitem () {
+            action_name = "calendar.new",
             text = _("Add New Calendar…")
         };
 
         var import_calendar_button = new PopoverMenuitem () {
+            action_name = "calendar.import",
             text = _("Import iCalendar File…")
         };
 
@@ -54,6 +56,7 @@ public class Calendar.Widgets.SourcePopover : Gtk.Popover {
         };
 
         var accounts_button = new PopoverMenuitem () {
+            action_name = "calendar.accounts",
             text = _("Online Accounts Settings…")
         };
 
@@ -71,56 +74,6 @@ public class Calendar.Widgets.SourcePopover : Gtk.Popover {
         child = main_box;
         has_arrow = false;
         populate.begin ();
-
-        add_calendar_button.clicked.connect (() => {
-            edit_source ();
-        });
-
-        import_calendar_button.clicked.connect (() => {
-            var ics_filter = new Gtk.FileFilter ();
-            ics_filter.add_mime_type ("application/ics");
-
-            var file_dialog = new Gtk.FileDialog () {
-                title = _("Select ICS File to Import"),
-                accept_label = _("Open"),
-                default_filter = ics_filter
-            };
-
-            popdown ();
-
-            var main_window = ((Gtk.Application) Application.get_default ()).active_window;
-
-            file_dialog.open_multiple.begin (main_window, null, (obj, res) => {
-                GLib.File[] files = null;
-                try {
-                    var file_model = file_dialog.open_multiple.end (res);
-                    for (int i; i < file_model.get_n_items (); i++) {
-                        files += (File) file_model.get_item (i);
-                    }
-                } catch (Error e) {
-                    if (e.matches (Gtk.DialogError.quark (), Gtk.DialogError.DISMISSED)) {
-                        return;
-                    }
-
-                    critical (e.message);
-                    return;
-                }
-
-                var dialog = new Maya.View.ImportDialog (files) {
-                    modal = true,
-                    transient_for = main_window
-                };
-                dialog.present ();
-            });
-        });
-
-        accounts_button.clicked.connect (() => {
-            try {
-                AppInfo.launch_default_for_uri ("settings://accounts/online", null);
-            } catch (Error e) {
-                warning ("Failed to open account settings: %s", e.message);
-            }
-        });
     }
 
     private async void populate () {
