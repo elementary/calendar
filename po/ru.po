@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-19 04:01+0000\n"
-"PO-Revision-Date: 2026-04-25 13:55+0000\n"
+"PO-Revision-Date: 2026-12-27 16:05+0000\n"
 "Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
 "Language-Team: Russian <https://l10n.elementaryos.org/projects/calendar/"
 "calendar/ru/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2016-11-07 06:15+0000\n"
 
 #: core/Backends/LocalBackend.vala:27 core/Utils.vala:60
@@ -39,7 +39,7 @@ msgstr "ellie@primer.ru"
 
 #: core/Backends/PlacementWidget.vala:57
 msgid "Email"
-msgstr "E-mail"
+msgstr "Эл. почта"
 
 #: core/Backends/PlacementWidget.vala:72
 msgid "Keep a copy locally"
@@ -674,10 +674,9 @@ msgid "Show Week Numbers"
 msgstr "Показать номера недель"
 
 #: src/Grid/VAutoHider.vala:84 src/Grid/VAutoHider.vala:134
-#, fuzzy, c-format
-#| msgid "%i more…"
+#, c-format
 msgid "%u more…"
-msgstr "Ещё %i…"
+msgstr "Ещё %u…"
 
 #: src/SourceDialog/SourceDialog.vala:56
 msgid "Create"
