@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-19 04:01+0000\n"
-"PO-Revision-Date: 2025-11-03 08:55+0000\n"
-"Last-Translator: Leo <lenemter@gmail.com>\n"
+"PO-Revision-Date: 2026-12-27 16:05+0000\n"
+"Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
 "Language-Team: Russian <https://l10n.elementaryos.org/projects/calendar/"
 "extra/ru/>\n"
 "Language: ru\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2016-11-07 06:16+0000\n"
 
 #: data/calendar.metainfo.xml.in:10 data/io.elementary.calendar.desktop.in:3
@@ -65,10 +65,8 @@ msgid "Improve screen reader support"
 msgstr "Улучшена поддержка экранного диктора"
 
 #: data/calendar.metainfo.xml.in:77
-#, fuzzy
-#| msgid "Improve screen reader support"
 msgid "Improve touch screen support"
-msgstr "Улучшена поддержка экранного диктора"
+msgstr "Улучшена поддержка сенсорных экранов"
 
 #: data/calendar.metainfo.xml.in:105
 msgid "New flatter design"
