@@ -6,47 +6,13 @@ Source: https://github.com/elementary/calendar
 Files: *
 Copyright: 2011-2012 Maxwell Barvian <maxwell@elementaryos.org>
            2011 Aiman Baharna <aiman@globalstatic.net>
-           2011 Jaap Broekhuizen <jaapz.b@gmail.com>
+           2011-2012 Christian Dywan <christian@twotoasts.de>
+           2011-2012 Jaap Broekhuizen <jaapz.b@gmail.com>
            2011-2012 Lucas Baudin <xapantu@gmail.com>
+           2011-2012 Niels Avonds <niels.avonds@gmail.com>
            2011-2013 Cody Garver <cody@elementaryos.org>
            2013 Marcus Lundgren <marcus.lundgren@gmail.com>
            2012-2014 Corentin Noël <corentin@elementaryos.org>
-License: GPL-3.0+
-
-
-Files: Maya/Application.vala
-Copyright: 2011-2012 Maxwell Barvian <maxwell@elementaryos.org>
-License: GPL-3.0+
-
-
-Files: Maya/View/Widgets/ContractorButtonWithMenu.vala
-       Maya/Services/Contractor.vala
-       Maya/View/EventDialog.vala
-Copyright: 2011-2012 Jaap Broekhuizen
-License: GPL-3.0+
-
-
-Files: Maya/View/Widgets/Postler/* Maya/View/Grid/VAutoHider.vala
-Copyright: 2011 Christian Dywan <christian@twotoasts.de>
-License: LGPL-2.1+
-
-
-Files: Maya/Services/Dexter.vala
-Copyright: 2011-2012 Christian Dywan <christian@twotoasts.de>
-License: GPL-3.0+
-
-
-Files: Maya/View/Sidebar/AgendaView.vala
-Copyright: 2011-2012 Maxwell Barvian <maxwell@elementaryos.org>
-           2011-2012 Niels Avonds <niels.avonds@gmail.com>
-License: GPL-3.0+
-
-
-Files: Maya/View/Sidebar/SourceWidget.vala
-       Maya/View/Sidebar/EventWidget.vala
-       Maya/View/Grid/EventButton/SingleDayEventButton.vala
-       Maya/View/Grid/EventButton/MultiDayEventButton.vala
-Copyright: 2011-2012 Niels Avonds <niels.avonds@gmail.com>
 License: GPL-3.0+
 
 
