@@ -2,7 +2,7 @@ Source: io.elementary.calendar
 Section: utils
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                libadwaita-1-dev (>= 1.0.0),
                libecal2.0-dev | libecal1.2-dev (>= 3.8.0),
                libedataserver1.2-dev (>= 3.45.1),
