@@ -79,9 +79,9 @@ Description: Gtk calendar application (development files)
 
 Package: maya-calendar-plugin-google
 Architecture: any
-Enhances: maya-calendar
+Enhances: io.elementary.calendar
 Depends: libmaya-calendar0 (= ${binary:Version}),
-         maya-calendar (= ${binary:Version}),
+         io.elementary.calendar (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Gtk calendar application (Google Calendar plugin)
@@ -96,9 +96,9 @@ Description: Gtk calendar application (Google Calendar plugin)
 
 Package: maya-calendar-plugin-caldav
 Architecture: any
-Enhances: maya-calendar
+Enhances: io.elementary.calendar
 Depends: libmaya-calendar0 (= ${binary:Version}),
-         maya-calendar (= ${binary:Version}),
+         io.elementary.calendar (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Gtk calendar application (CalDAV plugin)
@@ -113,9 +113,9 @@ Description: Gtk calendar application (CalDAV plugin)
 
 Package: maya-calendar-plugin-webdav
 Architecture: any
-Enhances: maya-calendar
+Enhances: io.elementary.calendar
 Depends: libmaya-calendar0 (= ${binary:Version}),
-         maya-calendar (= ${binary:Version}),
+         io.elementary.calendar (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Gtk calendar application (WebDAV plugin)
